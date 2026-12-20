@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-vast"
+version = "0.1.0"
+description = "Serveur MCP pour louer des GPU sur Vast.ai, avec des garde-fous contre les dépenses"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["fastmcp>=4.2,<5", "httpx>=0.28,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+mcp-vast = "mcp_vast.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_vast"]

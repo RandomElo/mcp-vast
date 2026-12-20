@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+coverage/
+*.log
+# bases locales
+*.sqlite
+*.sqlite3
+*.db
+# éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# rapports, documents de travail, configuration d'assistant
+audits/
+docs/plans/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
